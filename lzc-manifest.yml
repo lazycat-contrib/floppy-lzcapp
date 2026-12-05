@@ -8,8 +8,8 @@ application:
 services:
   floppy:
     # ghcr.io/dannyvfilms/floppy:26.8.20
-    # upstream: ghcr.io/dannyvfilms/floppy:26.11.26
-    image: ghcr.1ms.run/dannyvfilms/floppy:26.11.26
+    # upstream: ghcr.io/dannyvfilms/floppy:26.12.5
+    image: ghcr.1ms.run/dannyvfilms/floppy:26.12.5
     environment:
       - TZ={{.U.timezone}}
       - SECRET={{ stable_secret "floppy_secret" }}
